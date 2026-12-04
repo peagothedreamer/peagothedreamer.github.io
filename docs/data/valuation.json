@@ -1,7 +1,7 @@
 {
   "asOf": "2026-12-03",
   "close": "美股收盘",
-  "generatedAt": "2026-12-03T21:34:19+00:00",
+  "generatedAt": "2026-12-04T11:04:14+00:00",
   "valuation": {
     "ttmPE": 23.55,
     "ttmPEAsOf": "2026-11-20",
@@ -13,7 +13,7 @@
   "sentiment": {
     "fearGreed": 47,
     "rating": "neutral",
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "source": "CNN"
   },
   "windows": {
@@ -29,8 +29,8 @@
         "percentile": 10
       },
       "vix": {
-        "value": 18.46,
-        "percentile": 65
+        "value": 20.5,
+        "percentile": 81
       }
     },
     "3": {
@@ -45,8 +45,8 @@
         "percentile": 8
       },
       "vix": {
-        "value": 18.46,
-        "percentile": 71
+        "value": 20.5,
+        "percentile": 83
       }
     },
     "5": {
@@ -61,8 +61,8 @@
         "percentile": 22
       },
       "vix": {
-        "value": 18.46,
-        "percentile": 55
+        "value": 20.5,
+        "percentile": 69
       }
     },
     "10": {
@@ -77,8 +77,8 @@
         "percentile": 35
       },
       "vix": {
-        "value": 18.46,
-        "percentile": 59
+        "value": 20.5,
+        "percentile": 70
       }
     }
   }
