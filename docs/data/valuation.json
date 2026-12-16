@@ -1,84 +1,84 @@
 {
-  "asOf": "2026-12-15",
+  "asOf": "2026-12-14",
   "close": "美股收盘",
-  "generatedAt": "2026-12-15T16:02:06+00:00",
+  "generatedAt": "2026-12-16T09:51:45+00:00",
   "valuation": {
     "ttmPE": 23.55,
     "ttmPEAsOf": "2026-11-20",
     "ttmPESource": "multpl.com",
     "forwardEpsGrowth": 0.1,
     "tenYearYield": 4.86,
-    "tenYearAsOf": "2026-12-15"
+    "tenYearAsOf": "2026-12-14"
   },
   "sentiment": {
-    "fearGreed": 23,
+    "fearGreed": 22,
     "rating": "extreme fear",
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "source": "CNN"
   },
   "windows": {
     "1": {
       "spx": {
-        "price": 6948.78,
-        "deviation": -10.4,
-        "percentile": 0
+        "price": 6984.58,
+        "deviation": -10.1,
+        "percentile": 1
       },
       "ndx": {
-        "price": 25953.38,
-        "deviation": -13.3,
+        "price": 25951.63,
+        "deviation": -13.5,
         "percentile": 1
       },
       "vix": {
-        "value": 25.1,
-        "percentile": 91
+        "value": 24.18,
+        "percentile": 89
       }
     },
     "3": {
       "spx": {
-        "price": 6948.78,
-        "deviation": -11.5,
-        "percentile": 1
+        "price": 6984.58,
+        "deviation": -11.0,
+        "percentile": 2
       },
       "ndx": {
-        "price": 25953.38,
+        "price": 25951.63,
         "deviation": -14.0,
         "percentile": 2
       },
       "vix": {
-        "value": 25.1,
-        "percentile": 94
+        "value": 24.18,
+        "percentile": 92
       }
     },
     "5": {
       "spx": {
-        "price": 6948.78,
-        "deviation": -9.6,
-        "percentile": 7
+        "price": 6984.58,
+        "deviation": -9.1,
+        "percentile": 9
       },
       "ndx": {
-        "price": 25953.38,
-        "deviation": -13.3,
+        "price": 25951.63,
+        "deviation": -13.2,
         "percentile": 8
       },
       "vix": {
-        "value": 25.1,
-        "percentile": 86
+        "value": 24.18,
+        "percentile": 83
       }
     },
     "10": {
       "spx": {
-        "price": 6948.78,
-        "deviation": -3.9,
-        "percentile": 28
+        "price": 6984.58,
+        "deviation": -3.4,
+        "percentile": 30
       },
       "ndx": {
-        "price": 25953.38,
-        "deviation": -10.1,
+        "price": 25951.63,
+        "deviation": -10.0,
         "percentile": 15
       },
       "vix": {
-        "value": 25.1,
-        "percentile": 85
+        "value": 24.18,
+        "percentile": 83
       }
     }
   }
